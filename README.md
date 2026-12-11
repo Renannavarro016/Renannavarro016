@@ -1,4 +1,4 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=364fe0&height=120&section=header"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8C5038&height=120&section=header"/>
 
 # 👨🏽‍💻 Renan Navarro
 
@@ -143,4 +143,4 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
 </p>
 
 <br>
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=364fe0&height=120&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8C5038&height=120&section=footer"/>
