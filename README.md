@@ -12,6 +12,8 @@ Além disso, também possuo conhecimentos em **HTML, CSS e JavaScript**, criando
 
 Atualmente estou estudando **Análise e Desenvolvimento de Sistemas** e aprofundando meus conhecimentos em **programação e desenvolvimento web**, sempre buscando evoluir minhas habilidades e aprender novas tecnologias.
 
+Atualmente, também atuo na área **administrativa**, exercendo funções de assistência e suporte. Entre minhas atividades, estão a realização de pesagens de **diversos insumos**, emissão de **notas fiscais (NF)**, devoluções de **NF, NF-e**, além da utilização de sistemas como **PIMS, DATASUL e TOTVS**. Contribuindo diretamente para os processos **administrativos** e de **faturamento** fiscal.
+
 Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente em busca de novos desafios que me permitam crescer profissionalmente e ampliar meus conhecimentos nesta área tão vasta e inovadora.
 
 🚀 Sempre aprendendo, criando e evoluindo.
