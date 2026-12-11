@@ -129,6 +129,14 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
     style="padding-right: 10px;" 
     src="./totvs.png" 
 />
+<img 
+    align="left" 
+    alt="Github" 
+    title="Github"
+    width="25px" 
+    style="padding-right: 10px;"
+    src="./github.jpg" 
+/>
 
 <br>
 <br>
