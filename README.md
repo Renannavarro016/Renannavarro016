@@ -102,8 +102,8 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
     alt="Github" 
     title="Github"
     width="25px" 
-    style="padding-right: 10px;" 
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg"
+    style="padding-right: 10px;"
+    src="./github.jpg" 
 />
 <img 
     align="left" 
@@ -128,14 +128,6 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
     width="25px" 
     style="padding-right: 10px;" 
     src="./totvs.png" 
-/>
-<img 
-    align="left" 
-    alt="Github" 
-    title="Github"
-    width="25px" 
-    style="padding-right: 10px;"
-    src="./github.jpg" 
 />
 
 <br>
