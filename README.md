@@ -58,7 +58,7 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
 <br>
 <br>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Renannavarro016&bg_color=2f42ad&color=ffffff&line=ffffff&point=7682c4&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Renannavarro016&bg_color=8C5038&color=ffffff&line=ffffff&point=8C4122&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br>
 <br>
