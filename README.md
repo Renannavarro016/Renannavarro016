@@ -103,7 +103,7 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
     title="Github"
     width="25px" 
     style="padding-right: 10px;"
-    src="./github.jpg" 
+    src="./Github.jpg" 
 />
 <img 
     align="left" 
