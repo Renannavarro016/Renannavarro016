@@ -120,7 +120,15 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
     width="26px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" 
-/> 
+/>
+<img 
+    align="left" 
+    alt="TOTVS" 
+    title="TOTVS"
+    width="25px" 
+    style="padding-right: 10px;" 
+    src="./totvs.png" 
+/>
 
 <br>
 <br>
