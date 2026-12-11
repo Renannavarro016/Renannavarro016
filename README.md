@@ -33,7 +33,7 @@ Sou apaixonado por tecnologia, design e desenvolvimento, e estou constantemente 
         <img 
             alt="youtube views" 
             title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCfPCT6fWfjmhaZKS5Z4QKFQ?color=c7c6bf&logo=eye&logoColor=black&style=for-the-badge&labelColor=dbd9d0"
+            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCfPCT6fWfjmhaZKS5Z4QKFQ?color=8C5038&logo=eye&logoColor=black&style=for-the-badge&labelColor=8C4122"
         />
     </a> 
     <a href="https://github.com/Renannavarro016?tab=repositories&sort=stargazers">
