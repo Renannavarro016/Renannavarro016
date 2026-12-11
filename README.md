@@ -2,7 +2,7 @@
 
 # 👨🏽‍💻 Renan Navarro
 
-**`Desenvolvedor Front-end`**
+**`Desenvolvedor Front-end | Administração`**
 
 ### Sobre Mim
 
